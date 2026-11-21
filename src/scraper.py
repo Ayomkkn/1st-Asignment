@@ -15,7 +15,7 @@ def scrape_book():
 	for book in soup.find_all('article', class_='product_pod'):
 		title = book.h3.a['title']
 		price = book.find('p', class_='price_color').text.replace('$', '')
-		rating = book.find('p", class = "star_rating')['class'][1]
+		rating = book.find('p', class_='star-rating')['class'][1]
 		availability = book.find('p', class_='instock availability').text.strip()
 		
 		books.append({
